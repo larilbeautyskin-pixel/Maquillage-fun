@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anime Nexus Premium</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  background:#030611;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(90,120,255,.12), transparent 25%),
+    radial-gradient(circle at 80% 35%, rgba(255,70,120,.10), transparent 20%),
+    radial-gradient(circle at 50% 80%, rgba(120,220,255,.08), transparent 25%);
+  pointer-events:none;
+  z-index:0;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:18px 42px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(3,6,17,.72);
+  backdrop-filter:blur(16px);
+  z-index:50;
+}
+
+nav strong{font-size:1.1rem;letter-spacing:.08em}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:22px;
+  font-weight:bold;
+  transition:.25s;
+}
+nav a:hover{opacity:.7}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:120px 20px 40px;
+  position:relative;
+  background:
+    linear-gradient(rgba(3,6,17,.35), rgba(3,6,17,.92)),
+    url('https://wallpaperaccess.com/full/2508507.jpg') center/cover no-repeat;
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:920px;
+  animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+  font-size:5.8rem;
+  line-height:1;
+  margin-bottom:18px;
+  text-shadow:0 0 28px rgba(255,255,255,.14);
+}
+
+.hero p{
+  font-size:1.15rem;
+  line-height:1.8;
+  color:#d8def5;
+  max-width:760px;
+  margin:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:28px;
+  padding:15px 30px;
+  border-radius:999px;
+  background:#fff;
+  color:#111;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.25s;
+}
+.btn:hover{transform:translateY(-3px)}
+
+section{
+  position:relative;
+  z-index:1;
+  max-width:1280px;
+  margin:auto;
+  padding:90px 24px;
+}
+
+h2{
+  font-size:2.7rem;
+  margin-bottom:26px;
+}
+
+.trailer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  gap:24px;
+}
+
+.video-box iframe,
+.video-box video{
+  width:100%;
+  height:430px;
+  border:none;
+  border-radius:24px;
+  display:block;
+  box-shadow:0 20px 80px rgba(0,0,0,.45);
+}
+
+.side-panel{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.04);
+  border-radius:24px;
+  padding:24px;
+  backdrop-filter:blur(10px);
+}
+
+.side-panel p{
+  color:#c8d1f1;
+  line-height:1.8;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
+}
+
+.card{
+  background:rgba(14,22,46,.72);
+  border-radius:22px;
+  overflow:hidden;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.04);
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 18px 50px rgba(0,0,0,.35);
+}
+
+.card img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  display:block;
+}
+
+.card-content{padding:20px}
+.card-content p{color:#cad2ee;line-height:1.7}
+
+.platforms{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.platforms a{
+  padding:12px 18px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.05);
+  color:white;
+  text-decoration:none;
+  border-radius:999px;
+  transition:.25s;
+}
+.platforms a:hover{background:rgba(255,255,255,.12)}
+
+footer{
+  text-align:center;
+  padding:42px 20px;
+  color:#98a3c8;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:960px){
+  .hero h1{font-size:4rem}
+  .trailer-grid{grid-template-columns:1fr}
+  .video-box iframe,.video-box video{height:320px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>ANIME NEXUS</strong>
+  <div>
+    <a href="#trailers">Trailers</a>
+    <a href="#animes">Animes</a>
+    <a href="#watch">Regarder</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Entre dans un autre monde</h1>
+    <p>
+      Une expérience immersive inspirée du cinéma, pensée pour ressentir la puissance visuelle des animes, leurs mondes et leur intensité.
+    </p>
+    <a class="btn" href="#trailers">Commencer</a>
+  </div>
+</header>
+
+<section id="trailers">
+  <h2>Trailers immersifs</h2>
+  <div class="trailer-grid">
+    <div class="video-box">
+      <iframe src="https://www.youtube.com/embed/4t__wczfpRI?autoplay=1&mute=1&loop=1&playlist=4t__wczfpRI" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+    <div class="side-panel">
+      <h3>Une ambiance vivante</h3>
+      <p>
+        Les bandes-annonces tournent en continu. L’idée est de créer une atmosphère qui capte le regard, donne de la profondeur et transforme la page en espace vivant.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="animes">
+  <h2>Univers iconiques</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://wallpaperaccess.com/full/84248.jpg" alt="Naruto">
+      <div class="card-content">
+        <h3>Naruto</h3>
+        <p>Le feu intérieur, la volonté et l’ascension d’un ninja qui refuse d’abandonner.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://wallpaperaccess.com/full/36626.jpg" alt="Attack on Titan">
+      <div class="card-content">
+        <h3>Attack on Titan</h3>
+        <p>Une tension constante entre liberté, survie et révélations vertigineuses.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://wallpaperaccess.com/full/39033.jpg" alt="Demon Slayer">
+      <div class="card-content">
+        <h3>Demon Slayer</h3>
+        <p>Une esthétique lumineuse et une intensité dramatique qui marque durablement.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="watch">
+  <h2>Regarder maintenant</h2>
+  <div class="platforms">
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+    <a href="https://www.crunchyroll.com" target="_blank">Crunchyroll</a>
+    <a href="https://www.netflix.com" target="_blank">Netflix</a>
+  </div>
+</section>
+
+<footer>
+Anime Nexus — expérience immersive premium
+</footer>
+
+</body>
+</html>
